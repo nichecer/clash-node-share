@@ -3,45 +3,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国_01 - nichec.com
-  server: 172.236.252.162
-  port: 443
-  type: vmess
-  udp: true
-  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-- name: 🇩🇪 德国_05 - nichec.com
-  server: 4263735de24626gem.garluma.ir
-  port: 3393
-  type: vless
-  udp: true
-  uuid: 845f5627-0cbb-4bd1-b1ce-f50836a18ee9
-  tls: true
-  skip-cert-verify: true
-  network: tcp
-  reality-opts:
-    public-key: UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE
-    short-id: 9791feaccc1ca4d8
-  servername: www.hetzner.com
-  client-fingerprint: chrome
 - name: 🇳🇱 荷兰_02 - nichec.com
-  server: 193.148.253.75
-  port: 443
-  type: vless
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  skip-cert-verify: true
-  network: tcp
-  reality-opts:
-    public-key: kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI
-    short-id: 8956c57cb4c4f8d2
-  servername: f0d7aft.nl13.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰_01 - nichec.com
   server: 13.141.51.162
   port: 443
   type: vless
@@ -55,51 +17,37 @@ proxies:
     short-id: e1fe01eaac657173
   servername: 55661dt.nl9.hopnode.icu
   client-fingerprint: firefox
-- name: 🇮🇹 意大利_07 - nichec.com
-  server: 202.50.253.27
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典_02 - nichec.com
-  server: 88.216.130.52
+- name: 🇩🇪 德国_04 - nichec.com
+  server: de.tlsov.pro
   port: 443
   type: vless
   udp: true
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  uuid: 679ffa40-510c-4800-b5fc-1141afa08a25
   tls: true
   skip-cert-verify: true
-  network: grpc
+  network: tcp
+  flow: xtls-rprx-vision
   reality-opts:
-    public-key: shReJB9qcFJwR2jR0CElV3nrLVsxbi6DCQhA2nBLN3Q
-    short-id: d1a124bd123d6fd6
-  servername: cloud.on3ok.com
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: api.v1.StreamService
+    public-key: K42aHYxM9Lt1Tl4vF-OniHV5pNju-wnB_opA-hVihgs
+    short-id: '1000'
+  servername: teamviewer.com
+  client-fingerprint: chrome
 - name: 🇩🇪 德国_01 - nichec.com
-  server: 47.254.149.88
+  server: 47.254.149.216
   port: 443
   type: ss
   udp: true
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇸🇪 瑞典_03 - nichec.com
-  server: 196.196.148.227
-  port: 443
-  type: vless
+- name: 🇮🇹 意大利_03 - nichec.com
+  server: 202.50.253.36
+  port: 19999
+  type: ss
   udp: true
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  tls: true
-  skip-cert-verify: true
-  network: tcp
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  servername: 6d0d3ct.se5.h1clayd.shop
-- name: 🇩🇪 德国_04 - nichec.com
-  server: 47.254.149.216
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国_03 - nichec.com
+  server: 47.254.149.88
   port: 443
   type: ss
   udp: true
@@ -119,122 +67,41 @@ proxies:
     short-id: 8bb8b79f1b956c75
   servername: ea3933t.fi1.h1clayd.click
   client-fingerprint: firefox
-- name: 🇳🇱 荷兰_03 - nichec.com
-  server: 196.196.148.85
-  port: 443
-  type: vless
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  skip-cert-verify: true
-  network: tcp
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇮🇹 意大利_01 - nichec.com
-  server: 202.50.253.81
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国_03 - nichec.com
-  server: 89.150.40.253
-  port: 443
-  type: vless
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  skip-cert-verify: true
-  network: grpc
-  reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: 54a479e84023e8c0
-  servername: c2a3fcg.de27.hopnode.icu
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 7b9452553f64
-- name: 🇮🇹 意大利_02 - nichec.com
-  server: 202.50.253.99
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利_05 - nichec.com
-  server: 202.50.253.18
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利_04 - nichec.com
-  server: 202.50.253.63
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利_03 - nichec.com
-  server: 202.50.253.90
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利_08 - nichec.com
-  server: 202.50.253.54
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国_01 - nichec.com
-  server: 196.196.149.4
-  port: 443
-  type: vless
-  udp: true
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  tls: true
-  skip-cert-verify: true
-  network: grpc
-  reality-opts:
-    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
-    short-id: 5bdc33e6167b1475
-  servername: ec5a2bg.es2.hopnode.icu
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: fbff9296e4c2
-- name: 🇮🇹 意大利_09 - nichec.com
+- name: 🇮🇹 意大利_06 - nichec.com
   server: 202.50.253.45
   port: 19999
   type: ss
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利_06 - nichec.com
-  server: 202.50.253.72
+- name: 🇮🇹 意大利_05 - nichec.com
+  server: 202.50.253.63
   port: 19999
   type: ss
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇱🇹 立陶宛_01 - nichec.com
-  server: 45.15.179.54
-  port: 443
+- name: 🇫🇮 芬兰_01 - nichec.com
+  server: r9.pythonmakemigreat.wiki
+  port: 8443
   type: vless
   udp: true
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
   tls: true
   skip-cert-verify: true
-  network: tcp
+  network: xhttp
   reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: chrome
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: ''
+  servername: stream.study.golangwikito.cfd
+  client-fingerprint: safari
+- name: 🇮🇹 意大利_04 - nichec.com
+  server: 202.50.253.99
+  port: 19999
+  type: ss
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典_01 - nichec.com
   server: 212.2.36.103
   port: 443
@@ -250,22 +117,58 @@ proxies:
     short-id: 227f99523234d6c5
   servername: aa4de5t.se-p1.hopnode.icu
   client-fingerprint: chrome
-- name: 🇭🇰 香港_01 - nichec.com
-  server: 0:0:0:0:0:ffff:8d0b:9561
-  port: 666
-  type: vmess
+- name: 🇮🇹 意大利_10 - nichec.com
+  server: 202.50.253.72
+  port: 19999
+  type: ss
   udp: true
-  uuid: rootface
-  alterId: 0
-  cipher: auto
-  tls: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利_02 - nichec.com
+  server: 202.50.253.90
+  port: 19999
+  type: ss
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利_09 - nichec.com
+  server: 202.50.253.27
+  port: 19999
+  type: ss
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利_07 - nichec.com
+  server: 202.50.253.54
+  port: 19999
+  type: ss
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国_02 - nichec.com
+  server: 89.150.40.253
+  port: 443
+  type: vless
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /tg@rootface
-    headers:
-      Host: 0:0:0:0:0:ffff:8d0b:9561
-- name: 🇸🇪 瑞典_04 - nichec.com
+  network: grpc
+  reality-opts:
+    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+    short-id: 54a479e84023e8c0
+  servername: c2a3fcg.de27.hopnode.icu
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 7b9452553f64
+- name: 🇮🇹 意大利_01 - nichec.com
+  server: 202.50.253.18
+  port: 19999
+  type: ss
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典_02 - nichec.com
   server: 94.185.83.38
   port: 443
   type: vless
@@ -280,19 +183,47 @@ proxies:
     short-id: 1c3e8241a8743df9
   servername: brointelengence.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国_02 - nichec.com
-  server: a3196936.de36.h1clayd.shop
+- name: 🇸🇪 瑞典_03 - nichec.com
+  server: 196.196.148.227
   port: 443
   type: vless
   udp: true
-  uuid: e5d459ef-25e2-41dd-a831-99952c9f5805
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
   tls: true
   skip-cert-verify: true
   network: tcp
   reality-opts:
-    public-key: xHVXc6expS0bsOsNYMin0j4ekHlc0q5OgDomyfS8_3o
-    short-id: 648577679a36897d
-  servername: a3196936.de36.h1clayd.shop
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: firefox
+- name: 🇱🇹 立陶宛_01 - nichec.com
+  server: 45.15.179.54
+  port: 443
+  type: vless
+  udp: true
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+  servername: bdc5a0t.lt4.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰_03 - nichec.com
+  server: 196.196.148.85
+  port: 443
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  servername: 5d0319t.nl7.h1clayd.click
   client-fingerprint: firefox
 - name: 🇵🇱 波兰_01 - nichec.com
   server: 45.92.143.22
@@ -308,7 +239,22 @@ proxies:
     short-id: 1463e3da6fb051f8
   servername: 95e489t.pl17.hopnode.icu
   client-fingerprint: chrome
-- name: 🇺🇸 美国_04 - nichec.com
+- name: 🇫🇷 法国_01 - nichec.com
+  server: 199.19.77.70
+  port: 443
+  type: vless
+  udp: true
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
+    short-id: 495b02e4ce9bacd3
+  servername: da1c91t.es2.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇺🇸 美国_01 - nichec.com
   server: 153.56.230.6
   port: 443
   type: vless
@@ -324,8 +270,36 @@ proxies:
   client-fingerprint: edge
   grpc-opts:
     grpc-service-name: 99f2107b03f8
-- name: 🇮🇹 意大利_10 - nichec.com
-  server: 202.50.253.36
+- name: 🇸🇬 新加坡_01 - nichec.com
+  server: 103.106.229.177
+  port: 21004
+  type: vless
+  udp: true
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: 4e0418d648f86141
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇳🇱 荷兰_01 - nichec.com
+  server: 13.141.36.136
+  port: 443
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  skip-cert-verify: true
+  network: xhttp
+  reality-opts:
+    public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
+    short-id: 7b2b1a14a6e0630d
+  servername: fc82dfx.nl8.h1clayd.click
+  client-fingerprint: ios
+- name: 🇮🇹 意大利_08 - nichec.com
+  server: 202.50.253.81
   port: 19999
   type: ss
   udp: true
@@ -335,35 +309,33 @@ proxy-groups:
 - name: 节点选择
   type: select
   proxies:
-  - 🇺🇸 美国_01 - nichec.com
-  - 🇩🇪 德国_05 - nichec.com
   - 🇳🇱 荷兰_02 - nichec.com
-  - 🇳🇱 荷兰_01 - nichec.com
-  - 🇮🇹 意大利_07 - nichec.com
-  - 🇸🇪 瑞典_02 - nichec.com
-  - 🇩🇪 德国_01 - nichec.com
-  - 🇸🇪 瑞典_03 - nichec.com
   - 🇩🇪 德国_04 - nichec.com
-  - 🇪🇪 爱沙尼亚_01 - nichec.com
-  - 🇳🇱 荷兰_03 - nichec.com
-  - 🇮🇹 意大利_01 - nichec.com
-  - 🇩🇪 德国_03 - nichec.com
-  - 🇮🇹 意大利_02 - nichec.com
-  - 🇮🇹 意大利_05 - nichec.com
-  - 🇮🇹 意大利_04 - nichec.com
+  - 🇩🇪 德国_01 - nichec.com
   - 🇮🇹 意大利_03 - nichec.com
-  - 🇮🇹 意大利_08 - nichec.com
-  - 🇫🇷 法国_01 - nichec.com
-  - 🇮🇹 意大利_09 - nichec.com
+  - 🇩🇪 德国_03 - nichec.com
+  - 🇪🇪 爱沙尼亚_01 - nichec.com
   - 🇮🇹 意大利_06 - nichec.com
-  - 🇱🇹 立陶宛_01 - nichec.com
+  - 🇮🇹 意大利_05 - nichec.com
+  - 🇫🇮 芬兰_01 - nichec.com
+  - 🇮🇹 意大利_04 - nichec.com
   - 🇸🇪 瑞典_01 - nichec.com
-  - 🇭🇰 香港_01 - nichec.com
-  - 🇸🇪 瑞典_04 - nichec.com
-  - 🇩🇪 德国_02 - nichec.com
-  - 🇵🇱 波兰_01 - nichec.com
-  - 🇺🇸 美国_04 - nichec.com
   - 🇮🇹 意大利_10 - nichec.com
+  - 🇮🇹 意大利_02 - nichec.com
+  - 🇮🇹 意大利_09 - nichec.com
+  - 🇮🇹 意大利_07 - nichec.com
+  - 🇩🇪 德国_02 - nichec.com
+  - 🇮🇹 意大利_01 - nichec.com
+  - 🇸🇪 瑞典_02 - nichec.com
+  - 🇸🇪 瑞典_03 - nichec.com
+  - 🇱🇹 立陶宛_01 - nichec.com
+  - 🇳🇱 荷兰_03 - nichec.com
+  - 🇵🇱 波兰_01 - nichec.com
+  - 🇫🇷 法国_01 - nichec.com
+  - 🇺🇸 美国_01 - nichec.com
+  - 🇸🇬 新加坡_01 - nichec.com
+  - 🇳🇱 荷兰_01 - nichec.com
+  - 🇮🇹 意大利_08 - nichec.com
   - DIRECT
 rules:
 - MATCH,节点选择
