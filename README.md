@@ -4,14 +4,14 @@
 
 ## 最近一轮检测与更新
 
-- 最近成功整理：2026-12-24 03:50:22
-- 节点数量：49
-- 最低延迟：436 ms
-- 平均延迟：1455 ms
-- 最高下载速度（展示值）：12.94 MB/s
-- 地区标签：台湾_彰化县、美国_加州、美国_弗吉尼亚州、德国_黑森州、美国_伊利诺伊州、俄罗斯联邦_Moscow、以色列_特拉维夫区、法国_法兰西岛、美国_哥伦比亚特区、波兰_波美拉尼亚省、尼日尔_Niamey、美国_新泽西州、俄罗斯_Moscow、美国_加利福尼亚州、荷兰_林堡省
+- 最近成功整理：2026-12-24 08:21:09
+- 节点数量：94
+- 最低延迟：158 ms
+- 平均延迟：1316 ms
+- 最高下载速度（展示值）：12.87 MB/s
+- 地区标签：台湾_彰化县、香港_东区、荷兰_北荷兰省、香港_Kowloon、美国_加州、意大利_Lombardy、德国_黑森州、加拿大_安大略、俄罗斯联邦_Moscow、墨西哥_墨西哥城市、尼日尔_Niamey、美国_弗吉尼亚州、立陶宛_希奥利艾县、美国_伊利诺伊州、荷兰_林堡省、法国_法兰西岛、芬兰_新地区、奥地利_Vienna、波兰_波美拉尼亚省、波兰_Masovian、美国_哥伦比亚特区、美国_新泽西州、俄罗斯_Moscow
 - 检测方式：Mihomo 通过节点访问测试地址
-- 节点协议：ANYTLS、HYSTERIA、HYSTERIA2、VLESS、VMESS
+- 节点协议：ANYTLS、HYSTERIA、SS、TROJAN、VLESS、VMESS
 
 ## 订阅入口
 
@@ -29,31 +29,31 @@
 
 | 节点名称 | 地区标签 | 协议 | 延迟 | 展示速度 |
 | --- | --- | --- | ---: | ---: |
-| 台湾_彰化县_01 | 台湾_彰化县 | ANYTLS | 436 ms | 3.60 MB/s |
-| 台湾_彰化县_02 | 台湾_彰化县 | ANYTLS | 478 ms | 6.46 MB/s |
-| 美国_加州_01 | 美国_加州 | HYSTERIA | 550 ms | 1.94 MB/s |
-| 美国_加州_02 | 美国_加州 | HYSTERIA | 571 ms | 8.40 MB/s |
-| 美国_加州_03 | 美国_加州 | HYSTERIA | 626 ms | 4.17 MB/s |
-| 美国_加州_04 | 美国_加州 | HYSTERIA | 632 ms | 0.63 MB/s |
-| 美国_加州_05 | 美国_加州 | HYSTERIA | 632 ms | 4.64 MB/s |
-| 美国_加州_06 | 美国_加州 | HYSTERIA | 636 ms | 3.47 MB/s |
-| 美国_加州_07 | 美国_加州 | HYSTERIA | 650 ms | 4.48 MB/s |
-| 美国_加州_08 | 美国_加州 | HYSTERIA | 660 ms | 9.09 MB/s |
-| 美国_加州_09 | 美国_加州 | HYSTERIA | 678 ms | 5.37 MB/s |
-| 美国_加州_10 | 美国_加州 | HYSTERIA | 690 ms | 9.41 MB/s |
-| 美国_加州_11 | 美国_加州 | HYSTERIA | 710 ms | 3.60 MB/s |
-| 美国_加州_12 | 美国_加州 | HYSTERIA | 716 ms | 10.95 MB/s |
-| 美国_加州_13 | 美国_加州 | HYSTERIA | 728 ms | 9.01 MB/s |
-| 美国_加州_14 | 美国_加州 | HYSTERIA | 742 ms | 4.57 MB/s |
-| 美国_加州_15 | 美国_加州 | HYSTERIA | 786 ms | 4.36 MB/s |
-| 美国_加州_16 | 美国_加州 | HYSTERIA | 859 ms | 4.17 MB/s |
-| 美国_弗吉尼亚州_01 | 美国_弗吉尼亚州 | HYSTERIA2 | 908 ms | 4.65 MB/s |
-| 美国_加州_17 | 美国_加州 | HYSTERIA | 913 ms | 9.55 MB/s |
-| 美国_加州_18 | 美国_加州 | HYSTERIA | 925 ms | 3.92 MB/s |
-| 德国_黑森州_01 | 德国_黑森州 | VLESS | 942 ms | 1.28 MB/s |
-| 德国_黑森州_02 | 德国_黑森州 | VLESS | 944 ms | 1.30 MB/s |
-| 美国_伊利诺伊州_01 | 美国_伊利诺伊州 | VMESS | 1058 ms | 7.69 MB/s |
-| 俄罗斯联邦_Moscow_01 | 俄罗斯联邦_Moscow | VLESS | 1190 ms | 3.42 MB/s |
+| 台湾_彰化县_01 | 台湾_彰化县 | ANYTLS | 158 ms | 8.01 MB/s |
+| 台湾_彰化县_02 | 台湾_彰化县 | ANYTLS | 194 ms | 3.09 MB/s |
+| 香港_东区_01 | 香港_东区 | ANYTLS | 195 ms | 1.04 MB/s |
+| 台湾_彰化县_03 | 台湾_彰化县 | ANYTLS | 301 ms | 11.07 MB/s |
+| 荷兰_北荷兰省_01 | 荷兰_北荷兰省 | VLESS | 372 ms | 1.81 MB/s |
+| 台湾_彰化县_04 | 台湾_彰化县 | ANYTLS | 421 ms | 9.70 MB/s |
+| 台湾_彰化县_05 | 台湾_彰化县 | ANYTLS | 496 ms | 1.84 MB/s |
+| 香港_Kowloon_01 | 香港_Kowloon | TROJAN | 547 ms | 0.86 MB/s |
+| 美国_加州_01 | 美国_加州 | HYSTERIA | 616 ms | 9.76 MB/s |
+| 美国_加州_02 | 美国_加州 | HYSTERIA | 618 ms | 5.28 MB/s |
+| 美国_加州_03 | 美国_加州 | HYSTERIA | 635 ms | 9.65 MB/s |
+| 美国_加州_04 | 美国_加州 | HYSTERIA | 645 ms | 11.44 MB/s |
+| 美国_加州_05 | 美国_加州 | HYSTERIA | 702 ms | 0.84 MB/s |
+| 美国_加州_06 | 美国_加州 | HYSTERIA | 736 ms | 2.47 MB/s |
+| 美国_加州_07 | 美国_加州 | HYSTERIA | 738 ms | 5.57 MB/s |
+| 美国_加州_08 | 美国_加州 | HYSTERIA | 756 ms | 12.77 MB/s |
+| 美国_加州_09 | 美国_加州 | HYSTERIA | 770 ms | 8.74 MB/s |
+| 香港_Kowloon_02 | 香港_Kowloon | TROJAN | 790 ms | 8.33 MB/s |
+| 美国_加州_10 | 美国_加州 | HYSTERIA | 806 ms | 10.71 MB/s |
+| 香港_Kowloon_03 | 香港_Kowloon | TROJAN | 812 ms | 7.91 MB/s |
+| 意大利_Lombardy_01 | 意大利_Lombardy | SS | 814 ms | 6.94 MB/s |
+| 香港_Kowloon_04 | 香港_Kowloon | TROJAN | 814 ms | 7.04 MB/s |
+| 香港_Kowloon_05 | 香港_Kowloon | TROJAN | 824 ms | 2.45 MB/s |
+| 美国_加州_11 | 美国_加州 | HYSTERIA | 838 ms | 1.08 MB/s |
+| 香港_Kowloon_06 | 香港_Kowloon | TROJAN | 848 ms | 12.64 MB/s |
 
 [查看全部展示节点的延迟数据](latency.json)
 
