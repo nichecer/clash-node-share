@@ -3,19 +3,12 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- type: vless
-  server: 188.164.248.110
+- type: ss
+  server: 49.51.39.148
   port: 443
+  cipher: chacha20-ietf-poly1305
+  password: LCvps-199-168-136-193-bak8443
   udp: true
-  uuid: 13134515-adc7-404b-8d2a-f9ad99e8dcbd
-  tls: true
-  servername: imanvipreserved.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: imanvipreserved.pages.dev
   name: 8元老牌专线机场：cczzuu.top
 - type: ss
   server: 82.153.62.145
@@ -25,29 +18,164 @@ proxies:
   udp: true
   name: 英国_英格兰_01
 - type: vless
+  server: 37.120.188.7
+  port: 443
+  udp: true
+  uuid: 64e6830d-b8f2-47bf-9cf2-3145daa7d4ff
+  packet-encoding: xudp
+  servername: 37.120.188.7
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 37.120.188.7
+  name: 德国_巴伐利亚州_01
+- type: ss
+  server: 64.204.147.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 德国_黑森州_01
+- type: ss
+  server: 151.244.213.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 巴西_圣保罗州_01
+- type: ss
+  server: 151.244.213.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 巴西_圣保罗州_02
+- type: vless
+  server: 2.27.130.64
+  port: 443
+  udp: true
+  uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0
+    short-id: 86b80f1e713a33ad
+  client-fingerprint: firefox
+  servername: kz.pink-service.ru
+  name: 哈萨克斯坦_Astana_01
+- type: hysteria
+  server: 137.175.82.44
+  port: 25673
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  name: 美国_加州_01
+- type: ss
+  server: 31.57.98.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 尼日利亚_拉各斯州_01
+- type: ss
+  server: 151.244.213.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 巴西_圣保罗州_03
+- type: ss
+  server: 151.244.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 巴西_圣保罗州_04
+- type: vmess
+  server: 64.204.147.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: 德国_黑森州_02
+- type: vless
+  server: 178.83.209.160
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  servername: cloudflare.com
+  name: 瑞士_苏黎世州_01
+- type: vless
+  server: 13.141.36.33
+  port: 443
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  packet-encoding: xudp
+  tls: true
+  reality-opts:
+    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
+    short-id: f72d4a2c7cbbacb1
+  client-fingerprint: chrome
+  servername: 80cb66x.nl13.h1clayd.click
+  network: xhttp
+  xhttp-opts:
+    path: /d610f026b146
+    host: 80cb66x.nl13.h1clayd.click
+    mode: auto
+  name: 荷兰_林堡省_01
+- type: vless
   server: 164.138.2.35
   port: 8443
   udp: true
   uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
   flow: xtls-rprx-vision
-  packet-encoding: xudp
   tls: true
   reality-opts:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
     short-id: 6ba85179e30d4fc2
-  client-fingerprint: edge
+  client-fingerprint: chrome
   servername: apple.com
   name: 芬兰_新地区_01
-- type: ss
-  server: 185.116.173.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- type: vmess
+  server: 64.204.147.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  name: 美国_加州_01
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: 德国_黑森州_03
+- type: vmess
+  server: 64.204.147.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  name: 德国_黑森州_04
 - type: hysteria
-  server: 137.175.82.42
-  port: 25671
+  server: 137.175.82.41
+  port: 25673
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
@@ -57,51 +185,64 @@ proxies:
   alpn:
   - h3
   name: 美国_加州_02
-- type: vless
-  server: www.hcaptcha.com
-  port: 80
-  udp: true
-  uuid: 42c5efc2-9479-49c3-8f4a-88855427cb0c
-  servername: www.hcaptcha.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.cipek2755.workers.dev
-  name: 美国_新泽西州_01
 - type: vmess
-  server: 82.153.62.44
-  port: 1270
+  server: 64.204.147.69
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   servername: xmfhlpy.com
+  client-fingerprint: chrome
+  name: 德国_黑森州_05
+- type: trojan
+  server: sclass-c2.catcat321.com
+  port: 20003
+  udp: true
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  tls: true
+  servername: sclass-c2.catcat321.com
   skip-cert-verify: true
-  name: 英国_英格兰_02
-- type: vmess
-  server: 82.153.62.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  name: 日本_Tokyo_01
+- type: vless
+  server: 87.82.61.52
+  port: 52014
   udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
   tls: true
-  servername: xmfhlpy.com
-  name: 英国_英格兰_03
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  servername: cloudflare.com
+  name: 英国_英格兰_02
 - type: hysteria
-  server: 137.175.82.41
-  port: 25674
+  server: 204.202.24.21
+  port: 35678
   protocol: udp
   up: 20 Mbps
   down: 20 Mbps
   auth-str: dongtaiwang.com
-  sni: bing.com
+  sni: www.bing.com
   skip-cert-verify: true
   alpn:
   - h3
   name: 美国_加州_03
+- type: vless
+  server: 103.238.227.211
+  port: 21004
+  udp: true
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  tls: true
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: 2f34703f16523c80
+  client-fingerprint: chrome
+  servername: www.cloudflare.com
+  name: 香港_油尖旺区_01
 - type: vless
   server: 37.120.188.7
   port: 443
@@ -113,354 +254,7 @@ proxies:
     path: /
     headers:
       Host: 37.120.188.7
-  name: 德国_巴伐利亚州_01
-- type: hysteria
-  server: 137.175.82.44
-  port: 25673
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: 美国_加州_04
-- type: hysteria
-  server: 137.175.82.44
-  port: 25673
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-  auth-str: dongtaiwang.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: 美国_加州_05
-- type: hysteria
-  server: 137.175.82.41
-  port: 25673
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: 美国_加州_06
-- type: vless
-  server: 135.126.85.18
-  port: 443
-  udp: true
-  uuid: 645710cd-317d-420b-bb07-db6620cc65d0
-  tls: true
-  servername: quill-harbor.cdn.cachefleet.com
-  client-fingerprint: qq
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 15e506a251cb5002
-  name: 波兰_Mazovia_01
-- type: ss
-  server: 185.184.128.1
-  port: 22
-  cipher: chacha20-ietf-poly1305
-  password: YxcLKKJQXxQYojaF
-  udp: true
-  name: 俄罗斯_Moscow_01
-- type: hysteria
-  server: 137.175.82.43
-  port: 25672
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: 美国_加州_07
-- type: hysteria
-  server: 38.174.184.195
-  port: 25674
-  protocol: udp
-  up: 20 Mbps
-  down: 20 Mbps
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: 美国_加州_08
-- type: hysteria
-  server: 137.175.82.41
-  port: 20022
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: 美国_加州_09
-- type: hysteria
-  server: 137.175.82.41
-  port: 25671
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: 美国_加州_10
-- type: hysteria
-  server: 137.175.82.43
-  port: 25672
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-  auth-str: dongtaiwang.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: 美国_加州_11
-- type: vless
-  server: 46.28.64.160
-  port: 443
-  udp: true
-  uuid: 351955cd-fcd8-437a-85fa-1e8f223aa662
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: UdORWupnFMb9iXNe961xx4QrCuVwuEg9XCkLOE5eRSg
-    short-id: 532e18d89700dc9b
-  client-fingerprint: chrome
-  servername: www.ubuntu.com
-  name: 拉脱维亚_Riga_01
-- type: vless
-  server: 195.20.19.203
-  port: 443
-  udp: true
-  uuid: 0bffd813-8ab5-490d-8a75-681661ca5481
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: NZyZcaGHgMSukCFHiZp2wFpAjqtZ-Ygpp0TPyVbpU1s
-    short-id: 5b98ad2859b5669b
-  client-fingerprint: chrome
-  servername: www.ubuntu.com
-  name: 摩尔多瓦_ChișinăuMunicipality_01
-- type: vless
-  server: 167.17.33.127
-  port: 49448
-  udp: true
-  uuid: 0aee6f21-b9cc-47e4-a447-c83d0976d57c
-  packet-encoding: xudp
-  tls: true
-  reality-opts:
-    public-key: NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY
-    short-id: 896ca4
-  client-fingerprint: chrome
-  servername: www.cloudflare.com
-  network: http
-  http-opts:
-    path:
-    - /
-    headers:
-      Host:
-      - technolife.com
-  name: 荷兰_北荷兰省_01
-- type: hysteria
-  server: 137.175.82.41
-  port: 45678
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: 美国_加州_12
-- type: hysteria
-  server: 137.175.82.41
-  port: 25674
-  protocol: udp
-  up: 20 Mbps
-  down: 20 Mbps
-  auth-str: dongtaiwang.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: 美国_加州_13
-- type: ss
-  server: 64.204.147.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 德国_黑森州_01
-- type: hysteria
-  server: 137.175.82.42
-  port: 20022
-  protocol: udp
-  up: 20 Mbps
-  down: 20 Mbps
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: 美国_加州_14
-- type: hysteria
-  server: 38.174.184.194
-  port: 20022
-  protocol: udp
-  up: 20 Mbps
-  down: 20 Mbps
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: 美国_加州_15
-- type: vmess
-  server: 120.48.133.162
-  port: 10086
-  uuid: 44e4b174-fc3d-44da-94c5-4ef12ddedd33
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: 120.48.133.162
-  network: ws
-  ws-opts:
-    path: /
-  name: 中国_北京市_01
-- type: ss
-  server: 151.244.213.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 巴西_圣保罗州_01
-- type: vless
-  server: 6d0d3ct.se5.h1clayd.shop
-  port: 443
-  udp: true
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  packet-encoding: xudp
-  tls: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  client-fingerprint: chrome
-  servername: 6d0d3ct.se5.h1clayd.shop
-  name: 以色列_特拉维夫区_01
-- type: ss
-  server: 151.244.213.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 巴西_圣保罗州_02
-- type: hysteria
-  server: 137.175.82.43
-  port: 20022
-  protocol: udp
-  up: 20 Mbps
-  down: 20 Mbps
-  auth-str: dongtaiwang.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: 美国_加州_16
-- type: ss
-  server: 151.244.213.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 巴西_圣保罗州_03
-- type: vmess
-  server: 64.204.147.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  client-fingerprint: chrome
-  name: 德国_黑森州_02
-- type: ss
-  server: 151.244.213.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 巴西_圣保罗州_04
-- type: vmess
-  server: 64.204.147.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: 德国_黑森州_03
-- type: vless
-  server: 130.17.13.115
-  port: 443
-  udp: true
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-  tls: true
-  servername: app-base-njw3ky.pages.dev
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /ws?ip=130.17.13.115:443
-    headers:
-      Host: app-base-njw3ky.pages.dev
-  name: 德国_黑森州_04
-- type: vmess
-  server: 64.204.147.251
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 德国_黑森州_05
-- type: vmess
-  server: 151.242.20.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 墨西哥_墨西哥城市_01
-- type: hysteria
-  server: 137.175.82.41
-  port: 25672
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: 美国_加州_17
+  name: 德国_巴伐利亚州_02
 - type: vmess
   server: 64.204.147.161
   port: 1270
@@ -472,31 +266,30 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: true
   name: 德国_黑森州_06
+- type: vless
+  server: 82.110.60.16
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  servername: cloudflare.com
+  name: 英国_英格兰_03
 - type: vmess
-  server: 202.50.253.69
-  port: 11371
+  server: 64.204.147.161
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
-  servername: xmfhlpy.com
+  servername: 64.204.147.161
   skip-cert-verify: true
-  name: 意大利_Lombardy_01
-- type: vless
-  server: 159.195.248.130
-  port: 443
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  tls: true
-  servername: tvvtvtv.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: tvvtvtv.pages.dev
-  name: 奥地利_Vienna_01
+  name: 德国_黑森州_07
 - type: vmess
   server: 64.204.147.69
   port: 11371
@@ -506,30 +299,22 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-  name: 德国_黑森州_07
-- type: vmess
-  server: 64.204.147.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
   skip-cert-verify: true
+  client-fingerprint: chrome
   name: 德国_黑森州_08
 - type: vmess
-  server: 64.204.147.53
-  port: 1270
+  server: 64.204.147.69
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   servername: xmfhlpy.com
+  skip-cert-verify: true
   name: 德国_黑森州_09
 - type: vmess
-  server: 151.242.20.26
+  server: 64.204.147.161
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -537,226 +322,21 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: 墨西哥_墨西哥城市_02
-- type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  client-fingerprint: chrome
-  name: 巴西_圣保罗州_05
-- type: vmess
-  server: 151.244.213.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: 巴西_圣保罗州_06
-- type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: 巴西_圣保罗州_07
-- type: vmess
-  server: 151.244.213.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 巴西_圣保罗州_08
-- type: vmess
-  server: 151.244.213.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  client-fingerprint: chrome
-  name: 巴西_圣保罗州_09
+  name: 德国_黑森州_10
 - type: vless
-  server: 196.196.148.227
-  port: 443
+  server: 151.242.31.70
+  port: 52014
   udp: true
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  packet-encoding: none
-  tls: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  client-fingerprint: firefox
-  servername: 6d0d3ct.se5.h1clayd.shop
-  name: 尼日尔_Niamey_01
-- type: vmess
-  server: 151.244.213.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 巴西_圣保罗州_10
-- type: vless
-  server: 164.5.225.111
-  port: 443
-  udp: true
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   packet-encoding: xudp
   tls: true
   reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-  client-fingerprint: firefox
-  servername: 6eceedt.tr2.safetunn.shop
-  name: 芬兰_新地区_02
-- type: vmess
-  server: 64.204.147.251
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: 德国_黑森州_10
-- type: vmess
-  server: 151.244.213.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: 巴西_圣保罗州_11
-- type: vmess
-  server: 151.244.213.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 巴西_圣保罗州_12
-- type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 巴西_圣保罗州_13
-- type: trojan
-  server: sclass-c2.catcat321.com
-  port: 20003
-  udp: true
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  tls: true
-  servername: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  name: 日本_Tokyo_01
-- type: vmess
-  server: 151.244.213.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: 巴西_圣保罗州_14
-- type: vmess
-  server: 151.244.213.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: 巴西_圣保罗州_15
-- type: vmess
-  server: 151.244.213.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: 巴西_圣保罗州_16
-- type: hysteria
-  server: 204.202.24.20
-  port: 35678
-  protocol: udp
-  up: 100 Mbps
-  down: 100 Mbps
-  auth-str: dongtaiwang.com
-  sni: www.bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: 美国_加州_18
-- type: vmess
-  server: 151.244.213.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 巴西_圣保罗州_17
-- type: vmess
-  server: 151.244.213.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 巴西_圣保罗州_18
-- type: vmess
-  server: 151.244.213.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  client-fingerprint: chrome
-  name: 巴西_圣保罗州_19
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  servername: cloudflare.com
+  name: 德国_黑森州_11
 - type: hysteria
   server: 204.202.24.22
   port: 35678
@@ -768,20 +348,7 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-  name: 美国_加州_19
-- type: vless
-  server: 151.244.213.43
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  servername: cloudflare.com
-  name: 巴西_圣保罗州_20
+  name: 美国_加州_04
 - type: vmess
   server: 151.244.213.24
   port: 11371
@@ -791,20 +358,7 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-  name: 巴西_圣保罗州_21
-- type: vless
-  server: 151.244.213.7
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  servername: cloudflare.com
-  name: 巴西_圣保罗州_22
+  name: 巴西_圣保罗州_05
 - type: vmess
   server: 64.204.147.251
   port: 1270
@@ -815,74 +369,21 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   client-fingerprint: chrome
-  name: 德国_黑森州_11
-- type: vless
-  server: 151.244.213.52
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  servername: cloudflare.com
-  name: 巴西_圣保罗州_23
-- type: vless
-  server: 151.244.213.25
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  packet-encoding: xudp
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  servername: cloudflare.com
-  name: 巴西_圣保罗州_24
-- type: vless
-  server: 151.244.213.61
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  packet-encoding: xudp
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  servername: cloudflare.com
-  name: 巴西_圣保罗州_25
-- type: vless
-  server: 151.244.213.52
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  packet-encoding: xudp
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  servername: cloudflare.com
-  name: 巴西_圣保罗州_26
+  name: 德国_黑森州_12
+- type: hysteria
+  server: 204.202.24.20
+  port: 35678
+  protocol: udp
+  up: 100 Mbps
+  down: 100 Mbps
+  auth-str: dongtaiwang.com
+  sni: www.bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  name: 美国_加州_05
 - type: vmess
-  server: 202.50.253.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 意大利_Lombardy_02
-- type: vmess
-  server: 64.204.147.53
+  server: 64.204.147.161
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -890,8 +391,94 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
+  client-fingerprint: chrome
+  name: 德国_黑森州_13
+- type: vmess
+  server: 64.204.147.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+  name: 德国_黑森州_14
+- type: vless
+  server: 132.243.65.220
+  port: 8443
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  packet-encoding: none
+  tls: true
+  servername: ee3.relayhub.icu
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  network: xhttp
+  xhttp-opts:
+    path: /connect
+    mode: packet-up
+  name: 爱沙尼亚_哈尔尤县_01
+- type: hysteria
+  server: 137.175.82.42
+  port: 25671
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+  auth-str: dongtaiwang.com
+  sni: bing.com
   skip-cert-verify: true
-  name: 德国_黑森州_12
+  alpn:
+  - h3
+  name: 美国_加州_06
+- type: hysteria
+  server: 204.202.24.20
+  port: 35678
+  protocol: udp
+  up: 100 Mbps
+  down: 100 Mbps
+  auth-str: dongtaiwang.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  name: 美国_加州_07
+- type: hysteria
+  server: 137.175.82.43
+  port: 25672
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  name: 美国_加州_08
+- type: vmess
+  server: 64.204.147.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: 64.204.147.89
+  skip-cert-verify: true
+  name: 德国_黑森州_15
+- type: hysteria
+  server: 38.174.184.195
+  port: 25674
+  protocol: udp
+  up: 20 Mbps
+  down: 20 Mbps
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  name: 美国_加州_09
 - type: vless
   server: 151.242.31.25
   port: 52014
@@ -905,31 +492,206 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   client-fingerprint: random
   servername: cloudflare.com
-  name: 德国_黑森州_13
+  name: 德国_黑森州_16
+- type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: 巴西_圣保罗州_06
 - type: hysteria
-  server: 204.202.24.20
-  port: 35678
+  server: 137.175.82.41
+  port: 25671
   protocol: udp
-  up: 100 Mbps
-  down: 100 Mbps
+  up: 11 Mbps
+  down: 55 Mbps
   auth-str: dongtaiwang.com
+  sni: bing.com
   skip-cert-verify: true
   alpn:
   - h3
-  name: 美国_加州_20
+  name: 美国_加州_10
+- type: hysteria
+  server: 38.174.184.194
+  port: 20022
+  protocol: udp
+  up: 20 Mbps
+  down: 20 Mbps
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  name: 美国_加州_11
+- type: vmess
+  server: 64.204.147.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  name: 德国_黑森州_17
 - type: vless
-  server: 151.244.213.25
+  server: 82.110.60.16
   port: 52014
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
+  packet-encoding: xudp
   tls: true
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   client-fingerprint: random
   servername: cloudflare.com
-  name: 巴西_圣保罗州_27
+  name: 英国_英格兰_04
+- type: hysteria
+  server: 137.175.82.43
+  port: 20022
+  protocol: udp
+  up: 20 Mbps
+  down: 20 Mbps
+  auth-str: dongtaiwang.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  name: 美国_加州_12
+- type: vmess
+  server: 151.244.213.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: 巴西_圣保罗州_07
+- type: vless
+  server: 109.66.98.170
+  port: 443
+  udp: true
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  packet-encoding: xudp
+  tls: true
+  reality-opts:
+    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
+    short-id: 3fa7061ba75a8305
+  client-fingerprint: firefox
+  servername: 6bab49t.pl4.fernpath.top
+  name: 以色列_特拉维夫区_01
+- type: vmess
+  server: 82.153.62.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: 英国_英格兰_05
+- type: hysteria
+  server: 137.175.82.43
+  port: 25672
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+  auth-str: dongtaiwang.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  name: 美国_加州_13
+- type: vmess
+  server: 151.244.213.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+  name: 巴西_圣保罗州_08
+- type: hysteria
+  server: 163.172.117.163
+  port: 36699
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+  auth-str: dongtaiwang.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  name: 法国_法兰西岛_01
+- type: hysteria
+  server: 137.175.82.41
+  port: 25674
+  protocol: udp
+  up: 20 Mbps
+  down: 20 Mbps
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  name: 美国_加州_14
+- type: hysteria
+  server: 195.154.44.227
+  port: 55668
+  protocol: udp
+  up: 20 Mbps
+  down: 20 Mbps
+  auth-str: github.com/Alvin9999-newpac/fanqiang
+  skip-cert-verify: true
+  alpn:
+  - h3
+  name: 法国_法兰西岛_02
+- type: hysteria
+  server: 137.175.82.41
+  port: 45678
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  name: 美国_加州_15
+- type: hysteria
+  server: 38.6.222.132
+  port: 11008
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  name: 美国_加州_16
+- type: vless
+  server: 195.123.217.226
+  port: 443
+  udp: true
+  uuid: 6688df19-344d-43a4-a88e-74818287e3d2
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  reality-opts:
+    public-key: JOFRhs2gRd2i2jViV4LIprSTCW4L1KjTBV1D77kvPEg
+    short-id: fbdbf5ffcf9db4f5
+  client-fingerprint: chrome
+  servername: www.ubuntu.com
+  name: 荷兰_北荷兰省_01
 - type: vless
   server: 151.244.213.43
   port: 52014
@@ -943,9 +705,109 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   client-fingerprint: random
   servername: cloudflare.com
-  name: 巴西_圣保罗州_28
+  name: 巴西_圣保罗州_09
 - type: vmess
-  server: 151.244.213.6
+  server: 64.204.147.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+  name: 德国_黑森州_18
+- type: vless
+  server: 103.238.227.211
+  port: 21002
+  udp: true
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  tls: true
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: f0e6a8bb98db3efd
+  client-fingerprint: random
+  servername: www.cloudflare.com
+  name: 香港_油尖旺区_02
+- type: vless
+  server: 217.217.250.170
+  port: 443
+  udp: true
+  uuid: 0fcaa241-ef61-41a2-89b8-55e8e668ead8
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  reality-opts:
+    public-key: wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro
+    short-id: 79ce32eef8138ae8
+  client-fingerprint: chrome
+  servername: www.ubuntu.com
+  name: 印度_马哈拉施特拉邦_01
+- type: hysteria
+  server: 137.175.82.41
+  port: 25672
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  name: 美国_加州_17
+- type: hysteria
+  server: 38.6.222.131
+  port: 11008
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  name: 美国_加州_18
+- type: vless
+  server: 151.244.213.43
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  servername: cloudflare.com
+  name: 巴西_圣保罗州_10
+- type: vless
+  server: 132.243.65.76
+  port: 8443
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  packet-encoding: none
+  tls: true
+  servername: ee2.relaysurf.icu
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /connect
+    mode: packet-up
+  name: 爱沙尼亚_哈尔尤县_02
+- type: hysteria
+  server: 137.175.82.42
+  port: 20022
+  protocol: udp
+  up: 20 Mbps
+  down: 20 Mbps
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  name: 美国_加州_19
+- type: vmess
+  server: 151.244.213.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -953,54 +815,156 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-  name: 巴西_圣保罗州_29
+  skip-cert-verify: true
+  name: 巴西_圣保罗州_11
+- type: vmess
+  server: 202.50.253.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: 意大利_Lombardy_01
+- type: vless
+  server: 151.244.213.34
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  servername: cloudflare.com
+  name: 巴西_圣保罗州_12
+- type: vmess
+  server: 151.244.213.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: 巴西_圣保罗州_13
 - type: hysteria
-  server: 204.202.24.21
-  port: 35678
+  server: 38.6.222.132
+  port: 11008
   protocol: udp
-  up: 20 Mbps
-  down: 20 Mbps
+  up: 11 Mbps
+  down: 55 Mbps
   auth-str: dongtaiwang.com
-  sni: www.bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  name: 美国_加州_20
+- type: vless
+  server: 164.138.2.35
+  port: 8443
+  udp: true
+  uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
+  flow: xtls-rprx-vision
+  packet-encoding: none
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: 6ba85179e30d4fc2
+  client-fingerprint: edge
+  servername: apple.com
+  name: 芬兰_新地区_02
+- type: vless
+  server: binambinambinam2027.captain-na.com
+  port: 28206
+  udp: true
+  uuid: 5fd8c900-a346-4582-847a-df94dd5ed495
+  packet-encoding: xudp
+  tls: true
+  reality-opts:
+    public-key: hcAveolDRjYkLmBcy8Z98JP6j5QkT3hDbE_P_UCQUB4
+    short-id: e4dc6b92cfba9bb9
+  client-fingerprint: chrome
+  servername: www.cloudflare.com
+  network: http
+  http-opts:
+    path:
+    - /
+    headers:
+      Host:
+      - technolife.com
+  name: 荷兰_北荷兰省_02
+- type: vless
+  server: c2a3fcg.de27.hopnode.icu
+  port: 443
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  reality-opts:
+    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+    short-id: 54a479e84023e8c0
+  client-fingerprint: firefox
+  servername: c2a3fcg.de27.hopnode.icu
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7b9452553f64
+  name: 以色列_特拉维夫区_02
+- type: hysteria
+  server: 137.175.82.41
+  port: 25672
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+  auth-str: dongtaiwang.com
   skip-cert-verify: true
   alpn:
   - h3
   name: 美国_加州_21
 - type: vmess
-  server: 151.244.213.26
-  port: 1270
+  server: 151.244.213.51
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   servername: xmfhlpy.com
-  name: 巴西_圣保罗州_30
-- type: vmess
-  server: 151.244.213.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: 巴西_圣保罗州_31
-- type: vless
-  server: 201.24.113.15
-  port: 7443
-  udp: true
-  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
-  tls: true
-  servername: rockdash113.argonaft2.online
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /api
-    headers:
-      Host: rockdash113.argonaft2.online
-  name: 俄罗斯联邦_Moscow_01
+  name: 巴西_圣保罗州_14
+- type: ss
+  server: 82.153.62.181
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 英国_英格兰_06
+- type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  name: 巴西_圣保罗州_15
+- type: vless
+  server: 151.244.213.7
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  servername: cloudflare.com
+  name: 巴西_圣保罗州_16
 - type: hysteria
   server: 38.6.222.131
   port: 11008
@@ -1013,82 +977,6 @@ proxies:
   - h3
   name: 美国_加州_22
 - type: hysteria
-  server: 38.6.222.132
-  port: 11008
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-  auth-str: dongtaiwang.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: 美国_加州_23
-- type: hysteria
-  server: 38.6.222.131
-  port: 11008
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: 美国_加州_24
-- type: hysteria
-  server: 38.6.222.132
-  port: 11008
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: 美国_加州_25
-- type: vless
-  server: 9.247.54.226
-  port: 443
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  packet-encoding: xudp
-  tls: true
-  reality-opts:
-    public-key: LsaTohbE6CqCH9UbYKwIybVXG3E5Wgz_X9czqas2LAI
-    short-id: 9acff4d98e2fbcc6
-  client-fingerprint: firefox
-  servername: 35295cx.us8.h1clayd.click
-  network: xhttp
-  xhttp-opts:
-    path: /1812842934d4
-  name: 荷兰_北荷兰省_02
-- type: hysteria
-  server: 163.172.117.163
-  port: 36699
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: 法国_法兰西岛_01
-- type: vmess
-  server: 89.44.193.52
-  port: 443
-  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: zhongya.glnyhlgc.com
-  network: ws
-  ws-opts:
-    path: /7788/secret
-  name: 哈萨克斯坦_Almaty_01
-- type: hysteria
   server: 198.200.57.142
   port: 22335
   protocol: udp
@@ -1099,43 +987,45 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-  name: 美国_加州_26
-- type: hysteria
-  server: 62.210.70.191
-  port: 33221
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: 法国_法兰西岛_02
-- type: hysteria
-  server: 195.154.44.227
-  port: 55668
-  protocol: udp
-  up: 20 Mbps
-  down: 20 Mbps
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: 法国_法兰西岛_03
+  name: 美国_加州_23
 - type: vless
-  server: 64.204.147.25
+  server: 151.244.213.52
   port: 52014
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
+  packet-encoding: none
   tls: true
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   client-fingerprint: random
   servername: cloudflare.com
-  name: 德国_黑森州_14
+  name: 巴西_圣保罗州_17
+- type: vless
+  server: 151.244.213.61
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  packet-encoding: none
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  servername: cloudflare.com
+  name: 巴西_圣保罗州_18
+- type: vmess
+  server: 151.244.213.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  name: 巴西_圣保罗州_19
 - type: vmess
   server: 172.67.190.164
   port: 443
@@ -1151,16 +1041,179 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-  name: 美国_新泽西州_02
-- type: trojan
-  server: sclass-c2.catcat321.com
-  port: 20003
-  udp: true
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  tls: true
-  servername: hk.catxstar.com
+  name: 美国_新泽西州_01
+- type: hysteria
+  server: 137.175.82.41
+  port: 20022
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+  auth-str: dongtaiwang.com
+  sni: bing.com
   skip-cert-verify: true
-  name: 日本_Tokyo_02
+  alpn:
+  - h3
+  name: 美国_加州_24
+- type: vless
+  server: c3c488t.de27.hopnode.icu
+  port: 443
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  reality-opts:
+    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+    short-id: 755b0495328ac861
+  client-fingerprint: chrome
+  servername: c3c488t.de27.hopnode.icu
+  name: 以色列_特拉维夫区_03
+- type: ss
+  server: 151.244.213.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 巴西_圣保罗州_20
+- type: vmess
+  server: 151.242.20.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  name: 墨西哥_墨西哥城市_01
+- type: vless
+  server: 82.153.62.97
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  servername: cloudflare.com
+  name: 英国_英格兰_07
+- type: vless
+  server: 138.16.185.27
+  port: 443
+  udp: true
+  uuid: Fluffy_VPN-31IiMnqX
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  reality-opts:
+    public-key: 879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI
+    short-id: ''
+  client-fingerprint: chrome
+  servername: ya.ru
+  name: 俄罗斯联邦_Moscow_01
+- type: vmess
+  server: 151.244.213.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  name: 巴西_圣保罗州_21
+- type: vmess
+  server: 82.153.62.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  name: 英国_英格兰_08
+- type: vless
+  server: 31.70.206.203
+  port: 443
+  udp: true
+  uuid: cb50423e-92a1-4afb-b767-8bd6bc435b67
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
+    short-id: c44bcdb731f12c41
+  client-fingerprint: edge
+  servername: storage.yandexcloud.net
+  name: 德国_北莱茵-威斯特法伦_01
+- type: ss
+  server: 185.184.128.1
+  port: 22
+  cipher: chacha20-ietf-poly1305
+  password: YxcLKKJQXxQYojaF
+  udp: true
+  name: 俄罗斯_Moscow_01
+- type: vmess
+  server: 151.244.213.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  name: 巴西_圣保罗州_22
+- type: vmess
+  server: 151.244.213.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  name: 巴西_圣保罗州_23
+- type: vmess
+  server: 64.204.147.251
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: 德国_黑森州_19
+- type: vmess
+  server: 151.244.213.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: 巴西_圣保罗州_24
+- type: hysteria
+  server: 62.210.70.191
+  port: 33221
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  name: 法国_法兰西岛_03
+- type: vmess
+  server: 151.244.213.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  name: 巴西_圣保罗州_25
 - type: vmess
   server: 188.114.99.137
   port: 443
@@ -1178,138 +1231,196 @@ proxies:
       Host: guanwang.awsno.com
   name: 美国_哥伦比亚特区_01
 - type: vless
-  server: 76574ct.nl8.h1clayd.click
-  port: 443
+  server: 151.244.213.25
+  port: 52014
   udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  packet-encoding: none
   tls: true
   reality-opts:
-    public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
-    short-id: 2ca59bdc5121f921
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
   client-fingerprint: random
-  servername: 76574ct.nl8.h1clayd.click
-  name: 以色列_特拉维夫区_02
+  servername: cloudflare.com
+  name: 巴西_圣保罗州_26
+- type: vmess
+  server: 176.126.192.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: 英国_英格兰_09
 - type: vless
-  server: 199.19.77.70
+  server: 6eceedt.tr2.safetunn.shop
   port: 443
   udp: true
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
-    short-id: 495b02e4ce9bacd3
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
   client-fingerprint: chrome
-  servername: da1c91t.es2.hopnode.icu
-  name: 波兰_波美拉尼亚省_01
+  servername: 6eceedt.tr2.safetunn.shop
+  name: 芬兰_新地区_03
+- type: vless
+  server: 151.244.213.7
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  servername: cloudflare.com
+  name: 巴西_圣保罗州_27
+- type: vless
+  server: imaginary-warren.video-streams.org
+  port: 443
+  udp: true
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  tls: true
+  servername: imaginary-warren.video-streams.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: imaginary-warren.video-streams.org
+  name: 美国_加州_25
+- type: vmess
+  server: 151.244.213.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  name: 巴西_圣保罗州_28
 proxy-groups:
 - name: 节点选择
   type: select
   proxies:
   - 8元老牌专线机场：cczzuu.top
   - 英国_英格兰_01
-  - 芬兰_新地区_01
-  - 美国_加州_01
-  - 美国_加州_02
-  - 美国_新泽西州_01
-  - 英国_英格兰_02
-  - 英国_英格兰_03
-  - 美国_加州_03
   - 德国_巴伐利亚州_01
-  - 美国_加州_04
-  - 美国_加州_05
-  - 美国_加州_06
-  - 波兰_Mazovia_01
-  - 俄罗斯_Moscow_01
-  - 美国_加州_07
-  - 美国_加州_08
-  - 美国_加州_09
-  - 美国_加州_10
-  - 美国_加州_11
-  - 拉脱维亚_Riga_01
-  - 摩尔多瓦_ChișinăuMunicipality_01
-  - 荷兰_北荷兰省_01
-  - 美国_加州_12
-  - 美国_加州_13
   - 德国_黑森州_01
-  - 美国_加州_14
-  - 美国_加州_15
-  - 中国_北京市_01
   - 巴西_圣保罗州_01
-  - 以色列_特拉维夫区_01
   - 巴西_圣保罗州_02
-  - 美国_加州_16
+  - 哈萨克斯坦_Astana_01
+  - 美国_加州_01
+  - 尼日利亚_拉各斯州_01
   - 巴西_圣保罗州_03
-  - 德国_黑森州_02
   - 巴西_圣保罗州_04
+  - 德国_黑森州_02
+  - 瑞士_苏黎世州_01
+  - 荷兰_林堡省_01
+  - 芬兰_新地区_01
   - 德国_黑森州_03
   - 德国_黑森州_04
+  - 美国_加州_02
   - 德国_黑森州_05
-  - 墨西哥_墨西哥城市_01
-  - 美国_加州_17
+  - 日本_Tokyo_01
+  - 英国_英格兰_02
+  - 美国_加州_03
+  - 香港_油尖旺区_01
+  - 德国_巴伐利亚州_02
   - 德国_黑森州_06
-  - 意大利_Lombardy_01
-  - 奥地利_Vienna_01
+  - 英国_英格兰_03
   - 德国_黑森州_07
   - 德国_黑森州_08
   - 德国_黑森州_09
-  - 墨西哥_墨西哥城市_02
-  - 巴西_圣保罗州_05
-  - 巴西_圣保罗州_06
-  - 巴西_圣保罗州_07
-  - 巴西_圣保罗州_08
-  - 巴西_圣保罗州_09
-  - 尼日尔_Niamey_01
-  - 巴西_圣保罗州_10
-  - 芬兰_新地区_02
   - 德国_黑森州_10
+  - 德国_黑森州_11
+  - 美国_加州_04
+  - 巴西_圣保罗州_05
+  - 德国_黑森州_12
+  - 美国_加州_05
+  - 德国_黑森州_13
+  - 德国_黑森州_14
+  - 爱沙尼亚_哈尔尤县_01
+  - 美国_加州_06
+  - 美国_加州_07
+  - 美国_加州_08
+  - 德国_黑森州_15
+  - 美国_加州_09
+  - 德国_黑森州_16
+  - 巴西_圣保罗州_06
+  - 美国_加州_10
+  - 美国_加州_11
+  - 德国_黑森州_17
+  - 英国_英格兰_04
+  - 美国_加州_12
+  - 巴西_圣保罗州_07
+  - 以色列_特拉维夫区_01
+  - 英国_英格兰_05
+  - 美国_加州_13
+  - 巴西_圣保罗州_08
+  - 法国_法兰西岛_01
+  - 美国_加州_14
+  - 法国_法兰西岛_02
+  - 美国_加州_15
+  - 美国_加州_16
+  - 荷兰_北荷兰省_01
+  - 巴西_圣保罗州_09
+  - 德国_黑森州_18
+  - 香港_油尖旺区_02
+  - 印度_马哈拉施特拉邦_01
+  - 美国_加州_17
+  - 美国_加州_18
+  - 巴西_圣保罗州_10
+  - 爱沙尼亚_哈尔尤县_02
+  - 美国_加州_19
   - 巴西_圣保罗州_11
+  - 意大利_Lombardy_01
   - 巴西_圣保罗州_12
   - 巴西_圣保罗州_13
-  - 日本_Tokyo_01
+  - 美国_加州_20
+  - 芬兰_新地区_02
+  - 荷兰_北荷兰省_02
+  - 以色列_特拉维夫区_02
+  - 美国_加州_21
   - 巴西_圣保罗州_14
+  - 英国_英格兰_06
   - 巴西_圣保罗州_15
   - 巴西_圣保罗州_16
-  - 美国_加州_18
+  - 美国_加州_22
+  - 美国_加州_23
   - 巴西_圣保罗州_17
   - 巴西_圣保罗州_18
   - 巴西_圣保罗州_19
-  - 美国_加州_19
-  - 巴西_圣保罗州_20
-  - 巴西_圣保罗州_21
-  - 巴西_圣保罗州_22
-  - 德国_黑森州_11
-  - 巴西_圣保罗州_23
-  - 巴西_圣保罗州_24
-  - 巴西_圣保罗州_25
-  - 巴西_圣保罗州_26
-  - 意大利_Lombardy_02
-  - 德国_黑森州_12
-  - 德国_黑森州_13
-  - 美国_加州_20
-  - 巴西_圣保罗州_27
-  - 巴西_圣保罗州_28
-  - 巴西_圣保罗州_29
-  - 美国_加州_21
-  - 巴西_圣保罗州_30
-  - 巴西_圣保罗州_31
-  - 俄罗斯联邦_Moscow_01
-  - 美国_加州_22
-  - 美国_加州_23
+  - 美国_新泽西州_01
   - 美国_加州_24
-  - 美国_加州_25
-  - 荷兰_北荷兰省_02
-  - 法国_法兰西岛_01
-  - 哈萨克斯坦_Almaty_01
-  - 美国_加州_26
-  - 法国_法兰西岛_02
+  - 以色列_特拉维夫区_03
+  - 巴西_圣保罗州_20
+  - 墨西哥_墨西哥城市_01
+  - 英国_英格兰_07
+  - 俄罗斯联邦_Moscow_01
+  - 巴西_圣保罗州_21
+  - 英国_英格兰_08
+  - 德国_北莱茵-威斯特法伦_01
+  - 俄罗斯_Moscow_01
+  - 巴西_圣保罗州_22
+  - 巴西_圣保罗州_23
+  - 德国_黑森州_19
+  - 巴西_圣保罗州_24
   - 法国_法兰西岛_03
-  - 德国_黑森州_14
-  - 美国_新泽西州_02
-  - 日本_Tokyo_02
+  - 巴西_圣保罗州_25
   - 美国_哥伦比亚特区_01
-  - 以色列_特拉维夫区_02
-  - 波兰_波美拉尼亚省_01
+  - 巴西_圣保罗州_26
+  - 英国_英格兰_09
+  - 芬兰_新地区_03
+  - 巴西_圣保罗州_27
+  - 美国_加州_25
+  - 巴西_圣保罗州_28
   - DIRECT
 rules:
 - MATCH,节点选择
