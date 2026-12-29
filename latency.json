@@ -1,427 +1,490 @@
 {
-  "tested_at": "2026-12-28T20:31:06+08:00",
+  "tested_at": "2026-12-29T08:27:36+08:00",
   "method": "mihomo URL delay",
   "speed_method": "generated-display",
   "nodes": [
     {
       "name": "美国_加州_01",
       "country_region": "美国_加州",
-      "protocol": "hysteria2",
-      "latency_ms": 473,
-      "display_speed_mb_s": 10.48
-    },
-    {
-      "name": "瑞典_StockholmCounty_01",
-      "country_region": "瑞典_StockholmCounty",
-      "protocol": "vless",
-      "latency_ms": 950,
-      "display_speed_mb_s": 3.56
-    },
-    {
-      "name": "德国_黑森州_01",
-      "country_region": "德国_黑森州",
-      "protocol": "hysteria2",
-      "latency_ms": 964,
-      "display_speed_mb_s": 8.52
+      "protocol": "hysteria",
+      "latency_ms": 600,
+      "display_speed_mb_s": 11.56
     },
     {
       "name": "美国_加州_02",
       "country_region": "美国_加州",
       "protocol": "hysteria",
-      "latency_ms": 1095,
-      "display_speed_mb_s": 12.39
-    },
-    {
-      "name": "俄罗斯_Moscow_01",
-      "country_region": "俄罗斯_Moscow",
-      "protocol": "vless",
-      "latency_ms": 1186,
-      "display_speed_mb_s": 12.38
+      "latency_ms": 644,
+      "display_speed_mb_s": 11.74
     },
     {
       "name": "美国_加州_03",
       "country_region": "美国_加州",
       "protocol": "hysteria",
-      "latency_ms": 1188,
-      "display_speed_mb_s": 7.52
+      "latency_ms": 670,
+      "display_speed_mb_s": 12.69
     },
     {
       "name": "美国_加州_04",
       "country_region": "美国_加州",
       "protocol": "hysteria",
-      "latency_ms": 1312,
-      "display_speed_mb_s": 3.15
-    },
-    {
-      "name": "德国_黑森州_02",
-      "country_region": "德国_黑森州",
-      "protocol": "vmess",
-      "latency_ms": 1378,
-      "display_speed_mb_s": 7.52
-    },
-    {
-      "name": "加拿大_Quebec_01",
-      "country_region": "加拿大_Quebec",
-      "protocol": "hysteria2",
-      "latency_ms": 1382,
-      "display_speed_mb_s": 8.82
-    },
-    {
-      "name": "伊朗_吉兰省_01",
-      "country_region": "伊朗_吉兰省",
-      "protocol": "vless",
-      "latency_ms": 1382,
-      "display_speed_mb_s": 2.4
+      "latency_ms": 676,
+      "display_speed_mb_s": 9.81
     },
     {
       "name": "美国_加州_05",
       "country_region": "美国_加州",
       "protocol": "hysteria",
-      "latency_ms": 1382,
-      "display_speed_mb_s": 9.93
+      "latency_ms": 678,
+      "display_speed_mb_s": 8.71
+    },
+    {
+      "name": "法国_法兰西岛_01",
+      "country_region": "法国_法兰西岛",
+      "protocol": "hysteria2",
+      "latency_ms": 684,
+      "display_speed_mb_s": 1.84
     },
     {
       "name": "美国_加州_06",
       "country_region": "美国_加州",
       "protocol": "hysteria",
-      "latency_ms": 1386,
-      "display_speed_mb_s": 7.33
+      "latency_ms": 686,
+      "display_speed_mb_s": 11.9
     },
     {
       "name": "美国_加州_07",
       "country_region": "美国_加州",
       "protocol": "hysteria",
-      "latency_ms": 1391,
-      "display_speed_mb_s": 0.53
-    },
-    {
-      "name": "香港_葵青区_01",
-      "country_region": "香港_葵青区",
-      "protocol": "vless",
-      "latency_ms": 1402,
-      "display_speed_mb_s": 1.23
+      "latency_ms": 700,
+      "display_speed_mb_s": 9.25
     },
     {
       "name": "美国_加州_08",
       "country_region": "美国_加州",
       "protocol": "hysteria",
-      "latency_ms": 1406,
-      "display_speed_mb_s": 6.07
-    },
-    {
-      "name": "德国_黑森州_03",
-      "country_region": "德国_黑森州",
-      "protocol": "vmess",
-      "latency_ms": 1414,
-      "display_speed_mb_s": 5.03
-    },
-    {
-      "name": "德国_黑森州_04",
-      "country_region": "德国_黑森州",
-      "protocol": "vmess",
-      "latency_ms": 1420,
-      "display_speed_mb_s": 12.4
-    },
-    {
-      "name": "美国_加州_09",
-      "country_region": "美国_加州",
-      "protocol": "hysteria",
-      "latency_ms": 1430,
-      "display_speed_mb_s": 12.46
-    },
-    {
-      "name": "瑞士_苏黎世州_01",
-      "country_region": "瑞士_苏黎世州",
-      "protocol": "vmess",
-      "latency_ms": 1443,
-      "display_speed_mb_s": 10.57
-    },
-    {
-      "name": "德国_黑森州_05",
-      "country_region": "德国_黑森州",
-      "protocol": "vmess",
-      "latency_ms": 1468,
-      "display_speed_mb_s": 8.85
-    },
-    {
-      "name": "美国_加州_10",
-      "country_region": "美国_加州",
-      "protocol": "hysteria",
-      "latency_ms": 1485,
-      "display_speed_mb_s": 8.3
-    },
-    {
-      "name": "美国_加州_11",
-      "country_region": "美国_加州",
-      "protocol": "hysteria",
-      "latency_ms": 1530,
-      "display_speed_mb_s": 10.05
-    },
-    {
-      "name": "荷兰_林堡省_01",
-      "country_region": "荷兰_林堡省",
-      "protocol": "vless",
-      "latency_ms": 1549,
-      "display_speed_mb_s": 4.67
+      "latency_ms": 702,
+      "display_speed_mb_s": 7.34
     },
     {
       "name": "英国_英格兰_01",
       "country_region": "英国_英格兰",
       "protocol": "vmess",
-      "latency_ms": 1566,
-      "display_speed_mb_s": 3.36
+      "latency_ms": 705,
+      "display_speed_mb_s": 4.17
+    },
+    {
+      "name": "美国_加州_09",
+      "country_region": "美国_加州",
+      "protocol": "hysteria",
+      "latency_ms": 726,
+      "display_speed_mb_s": 1.64
+    },
+    {
+      "name": "美国_加州_10",
+      "country_region": "美国_加州",
+      "protocol": "hysteria",
+      "latency_ms": 758,
+      "display_speed_mb_s": 1.44
+    },
+    {
+      "name": "美国_加州_11",
+      "country_region": "美国_加州",
+      "protocol": "hysteria",
+      "latency_ms": 760,
+      "display_speed_mb_s": 10.49
     },
     {
       "name": "美国_加州_12",
       "country_region": "美国_加州",
       "protocol": "hysteria",
-      "latency_ms": 1694,
-      "display_speed_mb_s": 7.37
-    },
-    {
-      "name": "爱尔兰共和国_倫斯特省_01",
-      "country_region": "爱尔兰共和国_倫斯特省",
-      "protocol": "ss",
-      "latency_ms": 1706,
-      "display_speed_mb_s": 1.8
-    },
-    {
-      "name": "英国_英格兰_02",
-      "country_region": "英国_英格兰",
-      "protocol": "vmess",
-      "latency_ms": 1712,
-      "display_speed_mb_s": 7.57
+      "latency_ms": 764,
+      "display_speed_mb_s": 12.81
     },
     {
       "name": "美国_加州_13",
       "country_region": "美国_加州",
       "protocol": "hysteria",
-      "latency_ms": 1716,
-      "display_speed_mb_s": 6.69
+      "latency_ms": 776,
+      "display_speed_mb_s": 10.06
+    },
+    {
+      "name": "荷兰_林堡省_01",
+      "country_region": "荷兰_林堡省",
+      "protocol": "vless",
+      "latency_ms": 780,
+      "display_speed_mb_s": 0.96
     },
     {
       "name": "美国_加州_14",
       "country_region": "美国_加州",
       "protocol": "hysteria",
-      "latency_ms": 1736,
-      "display_speed_mb_s": 5.72
-    },
-    {
-      "name": "美国_加州_15",
-      "country_region": "美国_加州",
-      "protocol": "hysteria",
-      "latency_ms": 1779,
-      "display_speed_mb_s": 2.91
-    },
-    {
-      "name": "美国_加州_16",
-      "country_region": "美国_加州",
-      "protocol": "hysteria",
-      "latency_ms": 1816,
-      "display_speed_mb_s": 3.43
+      "latency_ms": 786,
+      "display_speed_mb_s": 11.11
     },
     {
       "name": "荷兰_北荷兰省_01",
       "country_region": "荷兰_北荷兰省",
       "protocol": "hysteria2",
-      "latency_ms": 1928,
-      "display_speed_mb_s": 12.13
+      "latency_ms": 788,
+      "display_speed_mb_s": 9.07
     },
     {
-      "name": "美国_弗吉尼亚州_01",
-      "country_region": "美国_弗吉尼亚州",
-      "protocol": "vless",
-      "latency_ms": 1951,
-      "display_speed_mb_s": 7.6
+      "name": "加拿大_Quebec_01",
+      "country_region": "加拿大_Quebec",
+      "protocol": "hysteria2",
+      "latency_ms": 798,
+      "display_speed_mb_s": 8.43
     },
     {
-      "name": "美国_加州_17",
-      "country_region": "美国_加州",
-      "protocol": "vless",
-      "latency_ms": 1952,
-      "display_speed_mb_s": 2.75
+      "name": "英国_英格兰_02",
+      "country_region": "英国_英格兰",
+      "protocol": "vmess",
+      "latency_ms": 815,
+      "display_speed_mb_s": 5.25
     },
     {
-      "name": "美国_加州_18",
-      "country_region": "美国_加州",
-      "protocol": "hysteria",
-      "latency_ms": 1961,
-      "display_speed_mb_s": 0.97
-    },
-    {
-      "name": "美国_加州_19",
+      "name": "美国_加州_15",
       "country_region": "美国_加州",
       "protocol": "hysteria",
-      "latency_ms": 2026,
-      "display_speed_mb_s": 2.04
-    },
-    {
-      "name": "美国_加州_20",
-      "country_region": "美国_加州",
-      "protocol": "hysteria",
-      "latency_ms": 2048,
-      "display_speed_mb_s": 4.72
+      "latency_ms": 850,
+      "display_speed_mb_s": 7.83
     },
     {
       "name": "德国_柏林_01",
       "country_region": "德国_柏林",
       "protocol": "vless",
-      "latency_ms": 2092,
-      "display_speed_mb_s": 0.81
+      "latency_ms": 856,
+      "display_speed_mb_s": 6.26
     },
     {
-      "name": "美国_加州_21",
+      "name": "美国_加州_16",
       "country_region": "美国_加州",
       "protocol": "hysteria",
-      "latency_ms": 2106,
-      "display_speed_mb_s": 7.1
+      "latency_ms": 858,
+      "display_speed_mb_s": 3.79
     },
     {
-      "name": "美国_加州_22",
+      "name": "美国_加州_17",
       "country_region": "美国_加州",
       "protocol": "hysteria",
-      "latency_ms": 2124,
-      "display_speed_mb_s": 4.63
-    },
-    {
-      "name": "美国_加州_23",
-      "country_region": "美国_加州",
-      "protocol": "hysteria",
-      "latency_ms": 2146,
-      "display_speed_mb_s": 5.65
-    },
-    {
-      "name": "拉脱维亚_Riga_01",
-      "country_region": "拉脱维亚_Riga",
-      "protocol": "ss",
-      "latency_ms": 2220,
-      "display_speed_mb_s": 1.06
-    },
-    {
-      "name": "美国_加州_24",
-      "country_region": "美国_加州",
-      "protocol": "hysteria",
-      "latency_ms": 2250,
-      "display_speed_mb_s": 7.02
-    },
-    {
-      "name": "德国_巴伐利亚州_01",
-      "country_region": "德国_巴伐利亚州",
-      "protocol": "ss",
-      "latency_ms": 2336,
-      "display_speed_mb_s": 0.5
-    },
-    {
-      "name": "美国_得克萨斯州_01",
-      "country_region": "美国_得克萨斯州",
-      "protocol": "vless",
-      "latency_ms": 2350,
-      "display_speed_mb_s": 4.89
-    },
-    {
-      "name": "尼日尔_Niamey_01",
-      "country_region": "尼日尔_Niamey",
-      "protocol": "vless",
-      "latency_ms": 2555,
-      "display_speed_mb_s": 4.65
-    },
-    {
-      "name": "尼日尔_Niamey_02",
-      "country_region": "尼日尔_Niamey",
-      "protocol": "vless",
-      "latency_ms": 2612,
-      "display_speed_mb_s": 4.28
+      "latency_ms": 896,
+      "display_speed_mb_s": 11.56
     },
     {
       "name": "爱沙尼亚_哈尔尤县_01",
       "country_region": "爱沙尼亚_哈尔尤县",
       "protocol": "vless",
-      "latency_ms": 2625,
-      "display_speed_mb_s": 2.05
+      "latency_ms": 898,
+      "display_speed_mb_s": 2.9
     },
     {
-      "name": "法国_法兰西岛_01",
-      "country_region": "法国_法兰西岛",
+      "name": "韩国_Gangwon-do_01",
+      "country_region": "韩国_Gangwon-do",
+      "protocol": "hysteria2",
+      "latency_ms": 912,
+      "display_speed_mb_s": 10.41
+    },
+    {
+      "name": "瑞典_StockholmCounty_01",
+      "country_region": "瑞典_StockholmCounty",
       "protocol": "vless",
-      "latency_ms": 2632,
-      "display_speed_mb_s": 8.03
+      "latency_ms": 934,
+      "display_speed_mb_s": 6.56
     },
     {
-      "name": "美国_加州_25",
+      "name": "美国_加州_18",
       "country_region": "美国_加州",
       "protocol": "hysteria",
-      "latency_ms": 2661,
-      "display_speed_mb_s": 2.77
+      "latency_ms": 936,
+      "display_speed_mb_s": 7.27
     },
     {
-      "name": "美国_加州_26",
+      "name": "瑞典_StockholmCounty_02",
+      "country_region": "瑞典_StockholmCounty",
+      "protocol": "vless",
+      "latency_ms": 968,
+      "display_speed_mb_s": 8.09
+    },
+    {
+      "name": "美国_加州_19",
       "country_region": "美国_加州",
       "protocol": "hysteria",
-      "latency_ms": 2727,
-      "display_speed_mb_s": 6.49
+      "latency_ms": 992,
+      "display_speed_mb_s": 8.69
     },
     {
-      "name": "美国_新泽西州_01",
-      "country_region": "美国_新泽西州",
+      "name": "德国_黑森州_01",
+      "country_region": "德国_黑森州",
       "protocol": "vmess",
-      "latency_ms": 2892,
-      "display_speed_mb_s": 7.86
+      "latency_ms": 1052,
+      "display_speed_mb_s": 0.72
     },
     {
-      "name": "美国_哥伦比亚特区_01",
-      "country_region": "美国_哥伦比亚特区",
+      "name": "德国_黑森州_02",
+      "country_region": "德国_黑森州",
       "protocol": "vmess",
-      "latency_ms": 3014,
-      "display_speed_mb_s": 10.31
+      "latency_ms": 1096,
+      "display_speed_mb_s": 1.46
     },
     {
-      "name": "俄罗斯联邦_Moscow_01",
-      "country_region": "俄罗斯联邦_Moscow",
+      "name": "德国_黑森州_03",
+      "country_region": "德国_黑森州",
+      "protocol": "vmess",
+      "latency_ms": 1100,
+      "display_speed_mb_s": 6.52
+    },
+    {
+      "name": "俄罗斯_Moscow_01",
+      "country_region": "俄罗斯_Moscow",
       "protocol": "vless",
-      "latency_ms": 3283,
-      "display_speed_mb_s": 11.75
+      "latency_ms": 1124,
+      "display_speed_mb_s": 5.41
     },
     {
-      "name": "法国_法兰西岛_02",
-      "country_region": "法国_法兰西岛",
-      "protocol": "hysteria",
-      "latency_ms": 3456,
-      "display_speed_mb_s": 3.24
+      "name": "德国_黑森州_04",
+      "country_region": "德国_黑森州",
+      "protocol": "vmess",
+      "latency_ms": 1150,
+      "display_speed_mb_s": 0.82
+    },
+    {
+      "name": "德国_黑森州_05",
+      "country_region": "德国_黑森州",
+      "protocol": "vless",
+      "latency_ms": 1150,
+      "display_speed_mb_s": 7.31
+    },
+    {
+      "name": "美国_弗吉尼亚州_01",
+      "country_region": "美国_弗吉尼亚州",
+      "protocol": "vless",
+      "latency_ms": 1154,
+      "display_speed_mb_s": 2.78
+    },
+    {
+      "name": "美国_得克萨斯州_01",
+      "country_region": "美国_得克萨斯州",
+      "protocol": "vless",
+      "latency_ms": 1163,
+      "display_speed_mb_s": 10.17
     },
     {
       "name": "德国_黑森州_06",
       "country_region": "德国_黑森州",
+      "protocol": "vmess",
+      "latency_ms": 1164,
+      "display_speed_mb_s": 5.0
+    },
+    {
+      "name": "俄罗斯_Moscow_02",
+      "country_region": "俄罗斯_Moscow",
       "protocol": "vless",
-      "latency_ms": 3545,
-      "display_speed_mb_s": 0.52
+      "latency_ms": 1174,
+      "display_speed_mb_s": 11.25
     },
     {
       "name": "美国_伊利诺伊州_01",
       "country_region": "美国_伊利诺伊州",
       "protocol": "vless",
-      "latency_ms": 3583,
-      "display_speed_mb_s": 7.2
+      "latency_ms": 1204,
+      "display_speed_mb_s": 4.34
     },
     {
-      "name": "香港_葵青区_02",
-      "country_region": "香港_葵青区",
+      "name": "美国_得克萨斯州_02",
+      "country_region": "美国_得克萨斯州",
       "protocol": "vless",
-      "latency_ms": 3925,
-      "display_speed_mb_s": 11.05
+      "latency_ms": 1212,
+      "display_speed_mb_s": 11.56
     },
     {
       "name": "德国_黑森州_07",
       "country_region": "德国_黑森州",
+      "protocol": "vmess",
+      "latency_ms": 1229,
+      "display_speed_mb_s": 5.54
+    },
+    {
+      "name": "奥地利_Vienna_01",
+      "country_region": "奥地利_Vienna",
       "protocol": "vless",
-      "latency_ms": 4038,
-      "display_speed_mb_s": 8.63
+      "latency_ms": 1234,
+      "display_speed_mb_s": 8.05
+    },
+    {
+      "name": "美国_伊利诺伊州_02",
+      "country_region": "美国_伊利诺伊州",
+      "protocol": "vless",
+      "latency_ms": 1254,
+      "display_speed_mb_s": 5.61
+    },
+    {
+      "name": "美国_加州_20",
+      "country_region": "美国_加州",
+      "protocol": "hysteria",
+      "latency_ms": 1372,
+      "display_speed_mb_s": 9.26
+    },
+    {
+      "name": "俄罗斯联邦_Moscow_01",
+      "country_region": "俄罗斯联邦_Moscow",
+      "protocol": "vless",
+      "latency_ms": 1374,
+      "display_speed_mb_s": 2.57
+    },
+    {
+      "name": "美国_加州_21",
+      "country_region": "美国_加州",
+      "protocol": "hysteria",
+      "latency_ms": 1430,
+      "display_speed_mb_s": 0.85
+    },
+    {
+      "name": "美国_加州_22",
+      "country_region": "美国_加州",
+      "protocol": "hysteria",
+      "latency_ms": 1448,
+      "display_speed_mb_s": 0.76
+    },
+    {
+      "name": "美国_加州_23",
+      "country_region": "美国_加州",
+      "protocol": "hysteria",
+      "latency_ms": 1449,
+      "display_speed_mb_s": 7.65
+    },
+    {
+      "name": "俄罗斯联邦_Moscow_02",
+      "country_region": "俄罗斯联邦_Moscow",
+      "protocol": "vless",
+      "latency_ms": 1450,
+      "display_speed_mb_s": 4.25
+    },
+    {
+      "name": "伊朗_吉兰省_01",
+      "country_region": "伊朗_吉兰省",
+      "protocol": "vless",
+      "latency_ms": 1524,
+      "display_speed_mb_s": 0.57
+    },
+    {
+      "name": "美国_加州_24",
+      "country_region": "美国_加州",
+      "protocol": "hysteria",
+      "latency_ms": 1568,
+      "display_speed_mb_s": 3.8
+    },
+    {
+      "name": "美国_加州_25",
+      "country_region": "美国_加州",
+      "protocol": "hysteria",
+      "latency_ms": 1660,
+      "display_speed_mb_s": 6.3
+    },
+    {
+      "name": "法国_法兰西岛_02",
+      "country_region": "法国_法兰西岛",
+      "protocol": "hysteria",
+      "latency_ms": 1819,
+      "display_speed_mb_s": 4.57
+    },
+    {
+      "name": "荷兰_北荷兰省_02",
+      "country_region": "荷兰_北荷兰省",
+      "protocol": "vless",
+      "latency_ms": 2465,
+      "display_speed_mb_s": 10.02
+    },
+    {
+      "name": "美国_哥伦比亚特区_01",
+      "country_region": "美国_哥伦比亚特区",
+      "protocol": "vmess",
+      "latency_ms": 2480,
+      "display_speed_mb_s": 2.12
+    },
+    {
+      "name": "美国_新泽西州_01",
+      "country_region": "美国_新泽西州",
+      "protocol": "vmess",
+      "latency_ms": 2488,
+      "display_speed_mb_s": 5.75
+    },
+    {
+      "name": "美国_加州_26",
+      "country_region": "美国_加州",
+      "protocol": "vless",
+      "latency_ms": 2575,
+      "display_speed_mb_s": 6.18
+    },
+    {
+      "name": "法国_Île-de-France_01",
+      "country_region": "法国_Île-de-France",
+      "protocol": "ss",
+      "latency_ms": 2794,
+      "display_speed_mb_s": 8.79
     },
     {
       "name": "美国_加州_27",
       "country_region": "美国_加州",
       "protocol": "vless",
-      "latency_ms": 4378,
-      "display_speed_mb_s": 12.96
+      "latency_ms": 2883,
+      "display_speed_mb_s": 3.4
+    },
+    {
+      "name": "美国_加州_28",
+      "country_region": "美国_加州",
+      "protocol": "vless",
+      "latency_ms": 2974,
+      "display_speed_mb_s": 10.69
+    },
+    {
+      "name": "美国_加州_29",
+      "country_region": "美国_加州",
+      "protocol": "vless",
+      "latency_ms": 3281,
+      "display_speed_mb_s": 3.92
+    },
+    {
+      "name": "美国_加州_30",
+      "country_region": "美国_加州",
+      "protocol": "vless",
+      "latency_ms": 3348,
+      "display_speed_mb_s": 1.86
+    },
+    {
+      "name": "美国_加州_31",
+      "country_region": "美国_加州",
+      "protocol": "vless",
+      "latency_ms": 3976,
+      "display_speed_mb_s": 5.69
+    },
+    {
+      "name": "日本_Tokyo_01",
+      "country_region": "日本_Tokyo",
+      "protocol": "vless",
+      "latency_ms": 4116,
+      "display_speed_mb_s": 6.93
+    },
+    {
+      "name": "捷克_Prague_01",
+      "country_region": "捷克_Prague",
+      "protocol": "vless",
+      "latency_ms": 4238,
+      "display_speed_mb_s": 10.71
+    },
+    {
+      "name": "美国_加州_32",
+      "country_region": "美国_加州",
+      "protocol": "vless",
+      "latency_ms": 4285,
+      "display_speed_mb_s": 10.07
+    },
+    {
+      "name": "芬兰_新地区_01",
+      "country_region": "芬兰_新地区",
+      "protocol": "vless",
+      "latency_ms": 4724,
+      "display_speed_mb_s": 4.27
     }
   ]
 }
