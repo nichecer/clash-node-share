@@ -4,14 +4,14 @@
 
 ## 最近一轮检测与更新
 
-- 最近成功整理：2026-12-30 08:24:24
-- 节点数量：65
-- 最低延迟：624 ms
-- 平均延迟：1218 ms
-- 最高下载速度（展示值）：12.66 MB/s
-- 地区标签：美国_加州、德国_黑森州、法国_法兰西岛、法国_上法兰西大区、台湾_台北市、爱尔兰共和国_倫斯特省、荷兰_林堡省、美国_得克萨斯州、意大利_Lombardy、加拿大_Quebec、爱沙尼亚_哈尔尤县、芬兰_新地区、美国_新泽西州、荷兰_北荷兰省、巴西_圣保罗州、香港_Kowloon、美国_哥伦比亚特区
+- 最近成功整理：2026-12-30 20:27:35
+- 节点数量：54
+- 最低延迟：769 ms
+- 平均延迟：2146 ms
+- 最高下载速度（展示值）：12.47 MB/s
+- 地区标签：德国_黑森州、美国_加州、荷兰_北荷兰省、芬兰_新地区、意大利_Lombardy、新加坡_CentralSingapore、波兰_Mazovia、瑞典_乌普萨拉省、俄罗斯联邦_Moscow、德国_萨克森自由州、爱沙尼亚_哈尔尤县、加拿大_Quebec、美国_哥伦比亚特区、俄罗斯联邦_St.Petersburg、美国_北卡罗来纳州、法国_法兰西岛、捷克_Prague、香港_中西區、荷兰_林堡省、英国_英格兰
 - 检测方式：Mihomo 通过节点访问测试地址
-- 节点协议：ANYTLS、HYSTERIA、HYSTERIA2、SS、TROJAN、VLESS、VMESS
+- 节点协议：HYSTERIA、HYSTERIA2、SS、VLESS、VMESS
 
 ## 订阅入口
 
@@ -29,31 +29,31 @@
 
 | 节点名称 | 地区标签 | 协议 | 延迟 | 展示速度 |
 | --- | --- | --- | ---: | ---: |
-| 美国_加州_01 | 美国_加州 | HYSTERIA | 624 ms | 3.81 MB/s |
-| 德国_黑森州_01 | 德国_黑森州 | SS | 632 ms | 10.85 MB/s |
-| 法国_法兰西岛_01 | 法国_法兰西岛 | HYSTERIA2 | 642 ms | 12.66 MB/s |
-| 法国_上法兰西大区_01 | 法国_上法兰西大区 | HYSTERIA2 | 653 ms | 3.16 MB/s |
-| 法国_上法兰西大区_02 | 法国_上法兰西大区 | HYSTERIA2 | 666 ms | 1.87 MB/s |
-| 美国_加州_02 | 美国_加州 | HYSTERIA | 668 ms | 5.90 MB/s |
-| 美国_加州_03 | 美国_加州 | HYSTERIA | 674 ms | 12.58 MB/s |
-| 美国_加州_04 | 美国_加州 | HYSTERIA | 678 ms | 9.21 MB/s |
-| 美国_加州_05 | 美国_加州 | HYSTERIA | 696 ms | 5.63 MB/s |
-| 台湾_台北市_01 | 台湾_台北市 | ANYTLS | 706 ms | 6.69 MB/s |
-| 美国_加州_06 | 美国_加州 | HYSTERIA | 708 ms | 3.53 MB/s |
-| 爱尔兰共和国_倫斯特省_01 | 爱尔兰共和国_倫斯特省 | SS | 714 ms | 6.89 MB/s |
-| 美国_加州_07 | 美国_加州 | HYSTERIA | 747 ms | 6.86 MB/s |
-| 美国_加州_08 | 美国_加州 | HYSTERIA | 778 ms | 7.09 MB/s |
-| 美国_加州_09 | 美国_加州 | HYSTERIA | 784 ms | 12.54 MB/s |
-| 荷兰_林堡省_01 | 荷兰_林堡省 | VLESS | 805 ms | 11.53 MB/s |
-| 美国_加州_10 | 美国_加州 | HYSTERIA | 808 ms | 12.09 MB/s |
-| 美国_得克萨斯州_01 | 美国_得克萨斯州 | VLESS | 827 ms | 3.01 MB/s |
-| 意大利_Lombardy_01 | 意大利_Lombardy | SS | 832 ms | 5.55 MB/s |
-| 美国_加州_11 | 美国_加州 | HYSTERIA | 864 ms | 3.20 MB/s |
-| 加拿大_Quebec_01 | 加拿大_Quebec | HYSTERIA2 | 870 ms | 6.01 MB/s |
-| 美国_加州_12 | 美国_加州 | HYSTERIA | 876 ms | 0.87 MB/s |
-| 意大利_Lombardy_02 | 意大利_Lombardy | SS | 877 ms | 3.75 MB/s |
-| 美国_加州_13 | 美国_加州 | HYSTERIA | 918 ms | 9.97 MB/s |
-| 意大利_Lombardy_03 | 意大利_Lombardy | VMESS | 920 ms | 5.63 MB/s |
+| 德国_黑森州_01 | 德国_黑森州 | SS | 769 ms | 10.37 MB/s |
+| 德国_黑森州_02 | 德国_黑森州 | VMESS | 852 ms | 5.09 MB/s |
+| 美国_加州_01 | 美国_加州 | HYSTERIA | 989 ms | 6.83 MB/s |
+| 荷兰_北荷兰省_01 | 荷兰_北荷兰省 | VLESS | 1090 ms | 8.63 MB/s |
+| 芬兰_新地区_01 | 芬兰_新地区 | VLESS | 1152 ms | 11.02 MB/s |
+| 德国_黑森州_03 | 德国_黑森州 | SS | 1156 ms | 9.13 MB/s |
+| 德国_黑森州_04 | 德国_黑森州 | SS | 1224 ms | 0.50 MB/s |
+| 意大利_Lombardy_01 | 意大利_Lombardy | VMESS | 1298 ms | 4.30 MB/s |
+| 美国_加州_02 | 美国_加州 | HYSTERIA | 1310 ms | 3.89 MB/s |
+| 德国_黑森州_05 | 德国_黑森州 | SS | 1319 ms | 10.97 MB/s |
+| 意大利_Lombardy_02 | 意大利_Lombardy | VMESS | 1320 ms | 5.14 MB/s |
+| 美国_加州_03 | 美国_加州 | HYSTERIA | 1371 ms | 10.96 MB/s |
+| 意大利_Lombardy_03 | 意大利_Lombardy | VMESS | 1444 ms | 7.93 MB/s |
+| 德国_黑森州_06 | 德国_黑森州 | SS | 1468 ms | 2.99 MB/s |
+| 美国_加州_04 | 美国_加州 | HYSTERIA | 1499 ms | 2.59 MB/s |
+| 美国_加州_05 | 美国_加州 | HYSTERIA | 1612 ms | 1.71 MB/s |
+| 美国_加州_06 | 美国_加州 | HYSTERIA | 1664 ms | 11.48 MB/s |
+| 美国_加州_07 | 美国_加州 | HYSTERIA | 1716 ms | 9.00 MB/s |
+| 新加坡_CentralSingapore_01 | 新加坡_CentralSingapore | VLESS | 1739 ms | 2.94 MB/s |
+| 波兰_Mazovia_01 | 波兰_Mazovia | VLESS | 1756 ms | 3.30 MB/s |
+| 美国_加州_08 | 美国_加州 | HYSTERIA | 1769 ms | 12.47 MB/s |
+| 瑞典_乌普萨拉省_01 | 瑞典_乌普萨拉省 | VLESS | 1773 ms | 5.12 MB/s |
+| 意大利_Lombardy_04 | 意大利_Lombardy | VMESS | 1776 ms | 9.31 MB/s |
+| 美国_加州_09 | 美国_加州 | HYSTERIA | 1846 ms | 1.62 MB/s |
+| 美国_加州_10 | 美国_加州 | HYSTERIA | 1865 ms | 5.73 MB/s |
 
 [查看全部展示节点的延迟数据](latency.json)
 
